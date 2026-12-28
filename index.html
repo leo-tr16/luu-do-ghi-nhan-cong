@@ -7576,7 +7576,7 @@ leaveRec · Ghi theo đơn đã duyệt — Có lương cả ngày: 1 công phé
 forgot · Quên chấm: đã duyệt? — Xét đơn quên chấm công. HOD đã duyệt thì điền giờ ghi trong đơn. Chưa có đơn hoặc chưa duyệt thì đánh dấu chờ, nhắc nhân sự và HOD.
 otday · 6. Ghi nhận tạm giờ OT — Upload &amp; Support và Commerce Operations: làm quá giờ chuẩn ngày thường là được ghi nhận tạm OT, không cần đơn; OT remote ở nhà vẫn cần đơn duyệt. Các nhóm còn lại: cần đơn đã duyệt. Đây là số tạm, chưa bù công và chưa tính tiền.
 otoff · 6. Ghi nhận tạm giờ OT — Có đi làm vào ngày nghỉ, ngày nghỉ bù hoặc ngày lễ thì ghi toàn bộ giờ đã duyệt vào ngăn OT tương ứng, không ghi công làm. Cuối tháng đối soát và hiệu chỉnh.
-full · Đủ ngày trong tháng? — Đã ghi đủ mọi ngày trong tháng của từng người.
+full · Đã ghi hết tháng? — Đã ghi công cho tất cả các ngày trong tháng của từng người chưa? Chưa thì quay lại Bước 2 cho ngày kế tiếp.
 check · 7. Đối soát — Làm từ ngày 01 tháng sau. Lọc dòng chờ, dòng thiếu giờ, dòng sai lịch, hỏi lại nhân sự và HOD.
 fix · Có ngày phải sửa? — Ngày nào có thay đổi thì tính lại ngày đó từ Bước 2.
 enough · Đủ công chuẩn? — So tổng công của tháng với công chuẩn.
@@ -7640,22 +7640,22 @@ fill · Bù công thiếu bằng OT — Tỷ lệ 1 giờ bù 1 giờ. Không d�
 
         <!-- Swimlanes -->
         <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-0" x="40" y="52" width="1298" height="110" rx="10" class="c-lane" stroke-width="1"/>
-        <text x="54" y="74" class="t-heading" font-size="10" font-weight="600">01 / Thiết lập nền, không làm mỗi ngày</text>
+        <text x="54" y="74" class="t-heading" font-size="10" font-weight="600">Bước 0 và 1: Thiết lập, lấy công chuẩn tháng</text>
 
         <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-1" x="40" y="182" width="1298" height="110" rx="10" class="c-lane" stroke-width="1"/>
-        <text x="54" y="204" class="t-heading" font-size="10" font-weight="600">02 / Mỗi ngày, từng người: xét điều kiện</text>
+        <text x="54" y="204" class="t-heading" font-size="10" font-weight="600">Bước 2 đến 5: Mỗi ngày, xét điều kiện</text>
 
         <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-2" x="40" y="312" width="1298" height="110" rx="10" class="c-lane" stroke-width="1"/>
-        <text x="54" y="334" class="t-heading" font-size="10" font-weight="600">03 / Mỗi ngày, từng người: ghi nhận</text>
+        <text x="54" y="334" class="t-heading" font-size="10" font-weight="600">Bước 2 đến 6: Mỗi ngày, ghi nhận kết quả</text>
 
         <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-3" x="40" y="442" width="1298" height="110" rx="10" class="c-lane" stroke-width="1"/>
-        <text x="54" y="464" class="t-heading" font-size="10" font-weight="600">04 / Khép ngày</text>
+        <text x="54" y="464" class="t-heading" font-size="10" font-weight="600">Khép ngày</text>
 
         <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-4" x="40" y="572" width="1298" height="110" rx="10" class="c-lane" stroke-width="1"/>
-        <text x="54" y="594" class="t-heading" font-size="10" font-weight="600">05 / Cuối tháng: đối soát và chốt</text>
+        <text x="54" y="594" class="t-heading" font-size="10" font-weight="600">Bước 7 đến 9: Cuối tháng, đối soát và khóa</text>
 
         <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-5" x="40" y="702" width="1298" height="110" rx="10" class="c-lane" stroke-width="1"/>
-        <text x="54" y="724" class="t-heading" font-size="10" font-weight="600">06 / Cuối tháng: bù công, chuyển lương</text>
+        <text x="54" y="724" class="t-heading" font-size="10" font-weight="600">Bước 8 và 9: Bù công, chuyển tính lương</text>
 
         <!-- Phase headers -->
 
@@ -7686,7 +7686,7 @@ fill · Bù công thiếu bằng OT — Tỷ lệ 1 giờ bù 1 giờ. Không d�
         <path data-edge-from="auto" data-edge-to="autoRec" data-edge-label="có" data-edge-key="19" data-edge-id="n4" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="841.5999999999999,288;841.5999999999999,356" d="M 841.5999999999999 288 L 841.5999999999999 356" class="a-default" data-animate="edge" style="--step:12" stroke-width="1.4" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
         <path data-edge-from="clock" data-edge-to="forgot" data-edge-label="thiếu" data-edge-key="20" data-edge-id="n5" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="1043.6,288;1043.6,346" d="M 1043.6 288 L 1043.6 346" class="a-default" data-animate="edge" style="--step:12" stroke-width="1.4" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
         <path data-edge-from="forgot" data-edge-to="calc" data-edge-label="có: điền giờ" data-edge-key="21" data-edge-id="n6" data-edge-role="" data-composition-points="1123.6,382;1139.6,382;1139.6,302;1244.1999999999998,302;1244.1999999999998,278" d="M 1123.6 382 L 1131.9199999999998 382 Q 1139.6 382 1139.6 374.32 L 1139.6 310 Q 1139.6 302 1147.6 302 L 1238.1999999999998 302 Q 1244.1999999999998 302 1244.1999999999998 296 L 1244.1999999999998 278" class="a-default" data-animate="edge" style="--step:12" stroke-width="1.4" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
-        <path data-edge-from="full" data-edge-to="check" data-edge-label="đủ" data-edge-key="22" data-edge-id="p1" data-edge-role="" data-composition-points="62.80000000000001,519;20,519;20,642;64.80000000000001,642" d="M 78.35555555555557 519 L 32 519 Q 20 519 20 531 L 20 630 Q 20 642 32 642 L 64.80000000000001 642" class="a-emphasis" data-animate="edge" style="--step:12" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="full" data-edge-to="check" data-edge-label="rồi" data-edge-key="22" data-edge-id="p1" data-edge-role="" data-composition-points="62.80000000000001,519;20,519;20,642;64.80000000000001,642" d="M 78.35555555555557 519 L 32 519 Q 20 519 20 531 L 20 630 Q 20 642 32 642 L 64.80000000000001 642" class="a-emphasis" data-animate="edge" style="--step:12" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
         <path data-edge-from="check" data-edge-to="fix" data-edge-label="rà xong" data-edge-key="23" data-edge-id="p2" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="220.8,642;299.2,642" d="M 220.8 642 L 299.2 642" class="a-emphasis" data-animate="edge" style="--step:12" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
         <path data-edge-from="fix" data-edge-to="sum" data-edge-label="không" data-edge-key="24" data-edge-id="p3" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="459.2,642;513.5999999999999,642" d="M 459.2 642 L 513.5999999999999 642" class="a-emphasis" data-animate="edge" style="--step:12" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
         <path data-edge-from="sum" data-edge-to="enough" data-edge-label="tổng công" data-edge-key="25" data-edge-id="p4" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="669.5999999999999,642;761.5999999999999,642" d="M 669.5999999999999 642 L 761.5999999999999 642" class="a-emphasis" data-animate="edge" style="--step:12" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
@@ -7697,32 +7697,32 @@ fill · Bù công thiếu bằng OT — Tỷ lệ 1 giờ bù 1 giờ. Không d�
         <path data-edge-from="lock" data-edge-to="end" data-edge-label="bản khóa" data-edge-key="30" data-edge-id="p9" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="1251.1999999999998,668;1251.1999999999998,746" d="M 1251.1999999999998 668 L 1251.1999999999998 746" class="a-emphasis" data-animate="edge" style="--step:12" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
 
         <!-- Nodes -->
-        <g id="node-start" data-node-id="start" data-node-label="Bắt đầu" tabindex="0" role="button" aria-label="Focus Bắt đầu, Bảng công của tháng, Thiết lập nền, không làm mỗi ngày" aria-pressed="false" data-node-kind="external" data-node-sublabel="Bảng công của tháng" data-node-context="Thiết lập nền, không làm mỗi ngày" data-node-card="">
-          <title>Bắt đầu · Bảng công của tháng · Thiết lập nền, không làm mỗi ngày</title>
+        <g id="node-start" data-node-id="start" data-node-label="Bắt đầu" tabindex="0" role="button" aria-label="Focus Bắt đầu, Bảng công của tháng, Bước 0 và 1: Thiết lập, lấy công chuẩn tháng" aria-pressed="false" data-node-kind="external" data-node-sublabel="Bảng công của tháng" data-node-context="Bước 0 và 1: Thiết lập, lấy công chuẩn tháng" data-node-card="">
+          <title>Bắt đầu · Bảng công của tháng · Bước 0 và 1: Thiết lập, lấy công chuẩn tháng</title>
           <rect x="64.80000000000001" y="96" width="156" height="52" rx="8" class="c-mask" style="rx:26px;ry:26px;"/>
           <rect x="64.80000000000001" y="96" width="156" height="52" rx="8" class="c-external" data-animate="node" style="rx:26px;ry:26px;--step:6" stroke-width="1.5"/>
           <text data-node-label="" data-detail-anchor="" x="76.80000000000001" y="117.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="138">Bắt đầu</text>
           <text data-detail="context" x="76.80000000000001" y="134" class="t-muted" font-size="8" text-anchor="start" data-card-width="138">Bảng công của tháng</text>
         </g>
 
-        <g id="node-setup" data-node-id="setup" data-node-detail="Ca, quy tắc riêng và danh mục nhân sự thiết lập một lần, giữ nguyên qua các tháng. Chỉ sửa khi có yêu cầu đổi ca, có người vào, nghỉ, đổi team hoặc đổi cấp bậc." data-node-label="0. Thiết lập lịch và ca" tabindex="0" role="button" aria-label="Focus 0. Thiết lập lịch và ca, Một lần, sửa khi đổi, Thiết lập nền, không làm mỗi ngày" aria-pressed="false" data-node-kind="database" data-node-sublabel="Một lần, sửa khi đổi" data-node-context="Thiết lập nền, không làm mỗi ngày" data-node-card="">
-          <title>0. Thiết lập lịch và ca · Một lần, sửa khi đổi · Thiết lập nền, không làm mỗi ngày</title>
+        <g id="node-setup" data-node-id="setup" data-node-detail="Ca, quy tắc riêng và danh mục nhân sự thiết lập một lần, giữ nguyên qua các tháng. Chỉ sửa khi có yêu cầu đổi ca, có người vào, nghỉ, đổi team hoặc đổi cấp bậc." data-node-label="0. Thiết lập lịch và ca" tabindex="0" role="button" aria-label="Focus 0. Thiết lập lịch và ca, Một lần, sửa khi đổi, Bước 0 và 1: Thiết lập, lấy công chuẩn tháng" aria-pressed="false" data-node-kind="database" data-node-sublabel="Một lần, sửa khi đổi" data-node-context="Bước 0 và 1: Thiết lập, lấy công chuẩn tháng" data-node-card="">
+          <title>0. Thiết lập lịch và ca · Một lần, sửa khi đổi · Bước 0 và 1: Thiết lập, lấy công chuẩn tháng</title>
           <rect x="301.2" y="96" width="156" height="52" rx="8" class="c-mask"/>
           <rect x="301.2" y="96" width="156" height="52" rx="8" class="c-database" data-animate="node" style="--step:7" stroke-width="1.5"/>
           <text data-node-label="" data-detail-anchor="" x="313.2" y="117.5" class="t-primary" font-size="10.7" font-weight="600" text-anchor="start" data-card-width="138" textLength="138" lengthAdjust="spacingAndGlyphs">0. Thiết lập lịch và ca</text>
           <text data-detail="context" x="313.2" y="134" class="t-muted" font-size="8" text-anchor="start" data-card-width="138">Một lần, sửa khi đổi</text>
         </g>
 
-        <g id="node-month" data-node-id="month" data-node-detail="Công chuẩn lấy theo đúng tháng vì số ngày làm việc mỗi tháng khác nhau. Ngày lễ rơi vào ngày làm việc vẫn đếm." data-node-label="1. Lấy công chuẩn tháng" tabindex="0" role="button" aria-label="Focus 1. Lấy công chuẩn tháng, Theo Working Calendar, Thiết lập nền, không làm mỗi ngày" aria-pressed="false" data-node-kind="database" data-node-sublabel="Theo Working Calendar" data-node-context="Thiết lập nền, không làm mỗi ngày" data-node-card="">
-          <title>1. Lấy công chuẩn tháng · Theo Working Calendar · Thiết lập nền, không làm mỗi ngày</title>
+        <g id="node-month" data-node-id="month" data-node-detail="Công chuẩn lấy theo đúng tháng vì số ngày làm việc mỗi tháng khác nhau. Ngày lễ rơi vào ngày làm việc vẫn đếm." data-node-label="1. Lấy công chuẩn tháng" tabindex="0" role="button" aria-label="Focus 1. Lấy công chuẩn tháng, Theo Working Calendar, Bước 0 và 1: Thiết lập, lấy công chuẩn tháng" aria-pressed="false" data-node-kind="database" data-node-sublabel="Theo Working Calendar" data-node-context="Bước 0 và 1: Thiết lập, lấy công chuẩn tháng" data-node-card="">
+          <title>1. Lấy công chuẩn tháng · Theo Working Calendar · Bước 0 và 1: Thiết lập, lấy công chuẩn tháng</title>
           <rect x="513.5999999999999" y="96" width="156" height="52" rx="8" class="c-mask"/>
           <rect x="513.5999999999999" y="96" width="156" height="52" rx="8" class="c-database" data-animate="node" style="--step:8" stroke-width="1.5"/>
           <text data-node-label="" data-detail-anchor="" x="525.5999999999999" y="117.5" class="t-primary" font-size="10.7" font-weight="600" text-anchor="start" data-card-width="138" textLength="138" lengthAdjust="spacingAndGlyphs">1. Lấy công chuẩn tháng</text>
           <text data-detail="context" x="525.5999999999999" y="134" class="t-muted" font-size="8" text-anchor="start" data-card-width="138">Theo Working Calendar</text>
         </g>
 
-        <g id="node-day" data-node-id="day" data-node-detail="Theo lịch tháng: thứ Hai đến thứ Sáu và thứ Bảy làm việc cách tuần." data-node-label="2. Ngày làm việc?" tabindex="0" role="button" aria-label="Focus 2. Ngày làm việc?, Mỗi ngày, từng người: xét điều kiện" aria-pressed="false" data-node-kind="frontend" data-node-context="Mỗi ngày, từng người: xét điều kiện" data-node-card="">
-          <title>2. Ngày làm việc? · Mỗi ngày, từng người: xét điều kiện</title>
+        <g id="node-day" data-node-id="day" data-node-detail="Theo lịch tháng: thứ Hai đến thứ Sáu và thứ Bảy làm việc cách tuần." data-node-label="2. Ngày làm việc?" tabindex="0" role="button" aria-label="Focus 2. Ngày làm việc?, Bước 2 đến 5: Mỗi ngày, xét điều kiện" aria-pressed="false" data-node-kind="frontend" data-node-context="Bước 2 đến 5: Mỗi ngày, xét điều kiện" data-node-card="">
+          <title>2. Ngày làm việc? · Bước 2 đến 5: Mỗi ngày, xét điều kiện</title>
           <rect x="299.2" y="216" width="160" height="72" rx="8" class="c-mask" style="fill:transparent;stroke:transparent;"/>
           <rect x="299.2" y="216" width="160" height="72" rx="8" class="c-frontend" data-animate="node" style="fill:transparent;stroke:transparent;--step:0" stroke-width="1.5"/>
           <path d="M379.2 216L459.2 252L379.2 288L299.2 252Z" class="c-mask"/>
@@ -7730,8 +7730,8 @@ fill · Bù công thiếu bằng OT — Tỷ lệ 1 giờ bù 1 giờ. Không d�
           <text data-node-label="" x="379.2" y="256" class="t-primary" font-size="11" font-weight="600" text-anchor="middle" data-card-width="142">2. Ngày làm việc?</text>
         </g>
 
-        <g id="node-leave" data-node-id="leave" data-node-detail="Xét mọi ngày làm việc, kể cả nhóm Auto và ngày đã đủ giờ. Chỉ đơn đã được HOD duyệt mới có giá trị." data-node-label="3. Có đơn nghỉ?" tabindex="0" role="button" aria-label="Focus 3. Có đơn nghỉ?, Mỗi ngày, từng người: xét điều kiện" aria-pressed="false" data-node-kind="frontend" data-node-context="Mỗi ngày, từng người: xét điều kiện" data-node-card="">
-          <title>3. Có đơn nghỉ? · Mỗi ngày, từng người: xét điều kiện</title>
+        <g id="node-leave" data-node-id="leave" data-node-detail="Xét mọi ngày làm việc, kể cả nhóm Auto và ngày đã đủ giờ. Chỉ đơn đã được HOD duyệt mới có giá trị." data-node-label="3. Có đơn nghỉ?" tabindex="0" role="button" aria-label="Focus 3. Có đơn nghỉ?, Bước 2 đến 5: Mỗi ngày, xét điều kiện" aria-pressed="false" data-node-kind="frontend" data-node-context="Bước 2 đến 5: Mỗi ngày, xét điều kiện" data-node-card="">
+          <title>3. Có đơn nghỉ? · Bước 2 đến 5: Mỗi ngày, xét điều kiện</title>
           <rect x="511.5999999999999" y="216" width="160" height="72" rx="8" class="c-mask" style="fill:transparent;stroke:transparent;"/>
           <rect x="511.5999999999999" y="216" width="160" height="72" rx="8" class="c-frontend" data-animate="node" style="fill:transparent;stroke:transparent;--step:1" stroke-width="1.5"/>
           <path d="M591.5999999999999 216L671.5999999999999 252L591.5999999999999 288L511.5999999999999 252Z" class="c-mask"/>
@@ -7739,8 +7739,8 @@ fill · Bù công thiếu bằng OT — Tỷ lệ 1 giờ bù 1 giờ. Không d�
           <text data-node-label="" x="591.5999999999999" y="256" class="t-primary" font-size="11" font-weight="600" text-anchor="middle" data-card-width="142">3. Có đơn nghỉ?</text>
         </g>
 
-        <g id="node-auto" data-node-id="auto" data-node-detail="Founders và các vị trí Director-Level, không chấm công theo giờ." data-node-label="4. Nhóm Auto?" tabindex="0" role="button" aria-label="Focus 4. Nhóm Auto?, Mỗi ngày, từng người: xét điều kiện" aria-pressed="false" data-node-kind="frontend" data-node-context="Mỗi ngày, từng người: xét điều kiện" data-node-card="">
-          <title>4. Nhóm Auto? · Mỗi ngày, từng người: xét điều kiện</title>
+        <g id="node-auto" data-node-id="auto" data-node-detail="Founders và các vị trí Director-Level, không chấm công theo giờ." data-node-label="4. Nhóm Auto?" tabindex="0" role="button" aria-label="Focus 4. Nhóm Auto?, Bước 2 đến 5: Mỗi ngày, xét điều kiện" aria-pressed="false" data-node-kind="frontend" data-node-context="Bước 2 đến 5: Mỗi ngày, xét điều kiện" data-node-card="">
+          <title>4. Nhóm Auto? · Bước 2 đến 5: Mỗi ngày, xét điều kiện</title>
           <rect x="761.5999999999999" y="216" width="160" height="72" rx="8" class="c-mask" style="fill:transparent;stroke:transparent;"/>
           <rect x="761.5999999999999" y="216" width="160" height="72" rx="8" class="c-frontend" data-animate="node" style="fill:transparent;stroke:transparent;--step:2" stroke-width="1.5"/>
           <path d="M841.5999999999999 216L921.5999999999999 252L841.5999999999999 288L761.5999999999999 252Z" class="c-mask"/>
@@ -7748,8 +7748,8 @@ fill · Bù công thiếu bằng OT — Tỷ lệ 1 giờ bù 1 giờ. Không d�
           <text data-node-label="" x="841.5999999999999" y="256" class="t-primary" font-size="11" font-weight="600" text-anchor="middle" data-card-width="142">4. Nhóm Auto?</text>
         </g>
 
-        <g id="node-clock" data-node-id="clock" data-node-detail="Lần chấm sớm nhất là giờ vào, muộn nhất là giờ ra." data-node-label="Đủ giờ vào, giờ ra?" tabindex="0" role="button" aria-label="Focus Đủ giờ vào, giờ ra?, Mỗi ngày, từng người: xét điều kiện" aria-pressed="false" data-node-kind="frontend" data-node-context="Mỗi ngày, từng người: xét điều kiện" data-node-card="">
-          <title>Đủ giờ vào, giờ ra? · Mỗi ngày, từng người: xét điều kiện</title>
+        <g id="node-clock" data-node-id="clock" data-node-detail="Lần chấm sớm nhất là giờ vào, muộn nhất là giờ ra." data-node-label="Đủ giờ vào, giờ ra?" tabindex="0" role="button" aria-label="Focus Đủ giờ vào, giờ ra?, Bước 2 đến 5: Mỗi ngày, xét điều kiện" aria-pressed="false" data-node-kind="frontend" data-node-context="Bước 2 đến 5: Mỗi ngày, xét điều kiện" data-node-card="">
+          <title>Đủ giờ vào, giờ ra? · Bước 2 đến 5: Mỗi ngày, xét điều kiện</title>
           <rect x="963.5999999999999" y="216" width="160" height="72" rx="8" class="c-mask" style="fill:transparent;stroke:transparent;"/>
           <rect x="963.5999999999999" y="216" width="160" height="72" rx="8" class="c-frontend" data-animate="node" style="fill:transparent;stroke:transparent;--step:3" stroke-width="1.5"/>
           <path d="M1043.6 216L1123.6 252L1043.6 288L963.5999999999999 252Z" class="c-mask"/>
@@ -7757,48 +7757,48 @@ fill · Bù công thiếu bằng OT — Tỷ lệ 1 giờ bù 1 giờ. Không d�
           <text data-node-label="" x="1043.6" y="256" class="t-primary" font-size="11" font-weight="600" text-anchor="middle" data-card-width="142">Đủ giờ vào, giờ ra?</text>
         </g>
 
-        <g id="node-calc" data-node-id="calc" data-node-detail="Giờ làm = giờ ra − giờ vào − phần trùng giờ nghỉ trưa 12:00–13:30. Một ngày tối đa 1 công, gồm cả công phép nửa ngày." data-node-label="5. Tính công ngày" tabindex="0" role="button" aria-label="Focus 5. Tính công ngày, Giờ làm ÷ giờ chuẩn, Mỗi ngày, từng người: xét điều kiện" aria-pressed="false" data-node-kind="backend" data-node-sublabel="Giờ làm ÷ giờ chuẩn" data-node-context="Mỗi ngày, từng người: xét điều kiện" data-node-card="">
-          <title>5. Tính công ngày · Giờ làm ÷ giờ chuẩn · Mỗi ngày, từng người: xét điều kiện</title>
+        <g id="node-calc" data-node-id="calc" data-node-detail="Giờ làm = giờ ra − giờ vào − phần trùng giờ nghỉ trưa 12:00–13:30. Một ngày tối đa 1 công, gồm cả công phép nửa ngày." data-node-label="5. Tính công ngày" tabindex="0" role="button" aria-label="Focus 5. Tính công ngày, Giờ làm ÷ giờ chuẩn, Bước 2 đến 5: Mỗi ngày, xét điều kiện" aria-pressed="false" data-node-kind="backend" data-node-sublabel="Giờ làm ÷ giờ chuẩn" data-node-context="Bước 2 đến 5: Mỗi ngày, xét điều kiện" data-node-card="">
+          <title>5. Tính công ngày · Giờ làm ÷ giờ chuẩn · Bước 2 đến 5: Mỗi ngày, xét điều kiện</title>
           <rect x="1173.1999999999998" y="226" width="156" height="52" rx="8" class="c-mask"/>
           <rect x="1173.1999999999998" y="226" width="156" height="52" rx="8" class="c-backend" data-animate="node" style="--step:4" stroke-width="1.5"/>
           <text data-node-label="" data-detail-anchor="" x="1185.1999999999998" y="247.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="138">5. Tính công ngày</text>
           <text data-detail="context" x="1185.1999999999998" y="264" class="t-muted" font-size="8" text-anchor="start" data-card-width="138">Giờ làm ÷ giờ chuẩn</text>
         </g>
 
-        <g id="node-otoff" data-node-id="otoff" data-node-detail="Có đi làm vào ngày nghỉ, ngày nghỉ bù hoặc ngày lễ thì ghi toàn bộ giờ đã duyệt vào ngăn OT tương ứng, không ghi công làm. Cuối tháng đối soát và hiệu chỉnh." data-node-label="6. Ghi nhận tạm giờ OT" tabindex="0" role="button" aria-label="Focus 6. Ghi nhận tạm giờ OT, Ngày nghỉ (Ewe), lễ (Eph), Mỗi ngày, từng người: ghi nhận" aria-pressed="false" data-node-kind="messagebus" data-node-sublabel="Ngày nghỉ (Ewe), lễ (Eph)" data-node-context="Mỗi ngày, từng người: ghi nhận" data-node-card="">
-          <title>6. Ghi nhận tạm giờ OT · Ngày nghỉ (Ewe), lễ (Eph) · Mỗi ngày, từng người: ghi nhận</title>
+        <g id="node-otoff" data-node-id="otoff" data-node-detail="Có đi làm vào ngày nghỉ, ngày nghỉ bù hoặc ngày lễ thì ghi toàn bộ giờ đã duyệt vào ngăn OT tương ứng, không ghi công làm. Cuối tháng đối soát và hiệu chỉnh." data-node-label="6. Ghi nhận tạm giờ OT" tabindex="0" role="button" aria-label="Focus 6. Ghi nhận tạm giờ OT, Ngày nghỉ (Ewe), lễ (Eph), Bước 2 đến 6: Mỗi ngày, ghi nhận kết quả" aria-pressed="false" data-node-kind="messagebus" data-node-sublabel="Ngày nghỉ (Ewe), lễ (Eph)" data-node-context="Bước 2 đến 6: Mỗi ngày, ghi nhận kết quả" data-node-card="">
+          <title>6. Ghi nhận tạm giờ OT · Ngày nghỉ (Ewe), lễ (Eph) · Bước 2 đến 6: Mỗi ngày, ghi nhận kết quả</title>
           <rect x="64.80000000000001" y="356" width="156" height="52" rx="8" class="c-mask"/>
           <rect x="64.80000000000001" y="356" width="156" height="52" rx="8" class="c-messagebus" data-animate="node" style="--step:12" stroke-width="1.5"/>
           <text data-node-label="" data-detail-anchor="" x="76.80000000000001" y="377.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="138" textLength="138" lengthAdjust="spacingAndGlyphs">6. Ghi nhận tạm giờ OT</text>
           <text data-detail="context" x="76.80000000000001" y="394" class="t-muted" font-size="8" text-anchor="start" data-card-width="138">Ngày nghỉ (Ewe), lễ (Eph)</text>
         </g>
 
-        <g id="node-off" data-node-id="off" data-node-detail="Ngày lễ rơi vào ngày làm việc ghi 1 công lễ. Có đi làm ngày lễ vẫn giữ 1 công lễ, và được ghi thêm giờ OT ngày lễ 300%. Ngày nghỉ không đi làm thì để trống, không ghi 0 công." data-node-label="Ngày nghỉ, ngày lễ" tabindex="0" role="button" aria-label="Focus Ngày nghỉ, ngày lễ, Ngày lễ: ghi 1 công lễ, Mỗi ngày, từng người: ghi nhận" aria-pressed="false" data-node-kind="backend" data-node-sublabel="Ngày lễ: ghi 1 công lễ" data-node-context="Mỗi ngày, từng người: ghi nhận" data-node-card="">
-          <title>Ngày nghỉ, ngày lễ · Ngày lễ: ghi 1 công lễ · Mỗi ngày, từng người: ghi nhận</title>
+        <g id="node-off" data-node-id="off" data-node-detail="Ngày lễ rơi vào ngày làm việc ghi 1 công lễ. Có đi làm ngày lễ vẫn giữ 1 công lễ, và được ghi thêm giờ OT ngày lễ 300%. Ngày nghỉ không đi làm thì để trống, không ghi 0 công." data-node-label="Ngày nghỉ, ngày lễ" tabindex="0" role="button" aria-label="Focus Ngày nghỉ, ngày lễ, Ngày lễ: ghi 1 công lễ, Bước 2 đến 6: Mỗi ngày, ghi nhận kết quả" aria-pressed="false" data-node-kind="backend" data-node-sublabel="Ngày lễ: ghi 1 công lễ" data-node-context="Bước 2 đến 6: Mỗi ngày, ghi nhận kết quả" data-node-card="">
+          <title>Ngày nghỉ, ngày lễ · Ngày lễ: ghi 1 công lễ · Bước 2 đến 6: Mỗi ngày, ghi nhận kết quả</title>
           <rect x="301.2" y="356" width="156" height="52" rx="8" class="c-mask"/>
           <rect x="301.2" y="356" width="156" height="52" rx="8" class="c-backend" data-animate="node" style="--step:12" stroke-width="1.5"/>
           <text data-node-label="" data-detail-anchor="" x="313.2" y="377.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="138">Ngày nghỉ, ngày lễ</text>
           <text data-detail="context" x="313.2" y="394" class="t-muted" font-size="8" text-anchor="start" data-card-width="138">Ngày lễ: ghi 1 công lễ</text>
         </g>
 
-        <g id="node-leaveRec" data-node-id="leaveRec" data-node-detail="Có lương cả ngày: 1 công phép. Nghỉ không lương, ốm, thai sản: 0 công." data-node-label="Ghi theo đơn đã duyệt" tabindex="0" role="button" aria-label="Focus Ghi theo đơn đã duyệt, Có lương 1, không lương 0, Mỗi ngày, từng người: ghi nhận" aria-pressed="false" data-node-kind="backend" data-node-sublabel="Có lương 1, không lương 0" data-node-context="Mỗi ngày, từng người: ghi nhận" data-node-card="">
-          <title>Ghi theo đơn đã duyệt · Có lương 1, không lương 0 · Mỗi ngày, từng người: ghi nhận</title>
+        <g id="node-leaveRec" data-node-id="leaveRec" data-node-detail="Có lương cả ngày: 1 công phép. Nghỉ không lương, ốm, thai sản: 0 công." data-node-label="Ghi theo đơn đã duyệt" tabindex="0" role="button" aria-label="Focus Ghi theo đơn đã duyệt, Có lương 1, không lương 0, Bước 2 đến 6: Mỗi ngày, ghi nhận kết quả" aria-pressed="false" data-node-kind="backend" data-node-sublabel="Có lương 1, không lương 0" data-node-context="Bước 2 đến 6: Mỗi ngày, ghi nhận kết quả" data-node-card="">
+          <title>Ghi theo đơn đã duyệt · Có lương 1, không lương 0 · Bước 2 đến 6: Mỗi ngày, ghi nhận kết quả</title>
           <rect x="513.5999999999999" y="356" width="156" height="52" rx="8" class="c-mask"/>
           <rect x="513.5999999999999" y="356" width="156" height="52" rx="8" class="c-backend" data-animate="node" style="--step:12" stroke-width="1.5"/>
           <text data-node-label="" data-detail-anchor="" x="525.5999999999999" y="377.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="138" textLength="138" lengthAdjust="spacingAndGlyphs">Ghi theo đơn đã duyệt</text>
           <text data-detail="context" x="525.5999999999999" y="394" class="t-muted" font-size="8" text-anchor="start" data-card-width="138">Có lương 1, không lương 0</text>
         </g>
 
-        <g id="node-autoRec" data-node-id="autoRec" data-node-label="Ghi 1 công" tabindex="0" role="button" aria-label="Focus Ghi 1 công, Không cần giờ vào, ra, Mỗi ngày, từng người: ghi nhận" aria-pressed="false" data-node-kind="backend" data-node-sublabel="Không cần giờ vào, ra" data-node-context="Mỗi ngày, từng người: ghi nhận" data-node-card="">
-          <title>Ghi 1 công · Không cần giờ vào, ra · Mỗi ngày, từng người: ghi nhận</title>
+        <g id="node-autoRec" data-node-id="autoRec" data-node-label="Ghi 1 công" tabindex="0" role="button" aria-label="Focus Ghi 1 công, Không cần giờ vào, ra, Bước 2 đến 6: Mỗi ngày, ghi nhận kết quả" aria-pressed="false" data-node-kind="backend" data-node-sublabel="Không cần giờ vào, ra" data-node-context="Bước 2 đến 6: Mỗi ngày, ghi nhận kết quả" data-node-card="">
+          <title>Ghi 1 công · Không cần giờ vào, ra · Bước 2 đến 6: Mỗi ngày, ghi nhận kết quả</title>
           <rect x="763.5999999999999" y="356" width="156" height="52" rx="8" class="c-mask"/>
           <rect x="763.5999999999999" y="356" width="156" height="52" rx="8" class="c-backend" data-animate="node" style="--step:12" stroke-width="1.5"/>
           <text data-node-label="" data-detail-anchor="" x="775.5999999999999" y="377.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="138">Ghi 1 công</text>
           <text data-detail="context" x="775.5999999999999" y="394" class="t-muted" font-size="8" text-anchor="start" data-card-width="138">Không cần giờ vào, ra</text>
         </g>
 
-        <g id="node-forgot" data-node-id="forgot" data-node-detail="Xét đơn quên chấm công. HOD đã duyệt thì điền giờ ghi trong đơn. Chưa có đơn hoặc chưa duyệt thì đánh dấu chờ, nhắc nhân sự và HOD." data-node-label="Quên chấm: đã duyệt?" tabindex="0" role="button" aria-label="Focus Quên chấm: đã duyệt?, Mỗi ngày, từng người: ghi nhận" aria-pressed="false" data-node-kind="frontend" data-node-context="Mỗi ngày, từng người: ghi nhận" data-node-card="">
-          <title>Quên chấm: đã duyệt? · Mỗi ngày, từng người: ghi nhận</title>
+        <g id="node-forgot" data-node-id="forgot" data-node-detail="Xét đơn quên chấm công. HOD đã duyệt thì điền giờ ghi trong đơn. Chưa có đơn hoặc chưa duyệt thì đánh dấu chờ, nhắc nhân sự và HOD." data-node-label="Quên chấm: đã duyệt?" tabindex="0" role="button" aria-label="Focus Quên chấm: đã duyệt?, Bước 2 đến 6: Mỗi ngày, ghi nhận kết quả" aria-pressed="false" data-node-kind="frontend" data-node-context="Bước 2 đến 6: Mỗi ngày, ghi nhận kết quả" data-node-card="">
+          <title>Quên chấm: đã duyệt? · Bước 2 đến 6: Mỗi ngày, ghi nhận kết quả</title>
           <rect x="963.5999999999999" y="346" width="160" height="72" rx="8" class="c-mask" style="fill:transparent;stroke:transparent;"/>
           <rect x="963.5999999999999" y="346" width="160" height="72" rx="8" class="c-frontend" data-animate="node" style="fill:transparent;stroke:transparent;--step:12" stroke-width="1.5"/>
           <path d="M1043.6 346L1123.6 382L1043.6 418L963.5999999999999 382Z" class="c-mask"/>
@@ -7806,21 +7806,21 @@ fill · Bù công thiếu bằng OT — Tỷ lệ 1 giờ bù 1 giờ. Không d�
           <text data-node-label="" x="1043.6" y="386" class="t-primary" font-size="11" font-weight="600" text-anchor="middle" data-card-width="142">Quên chấm: đã duyệt?</text>
         </g>
 
-        <g id="node-otday" data-node-id="otday" data-node-detail="Upload &amp; Support và Commerce Operations: làm quá giờ chuẩn ngày thường là được ghi nhận tạm OT, không cần đơn; OT remote ở nhà vẫn cần đơn duyệt. Các nhóm còn lại: cần đơn đã duyệt. Đây là số tạm, chưa bù công và chưa tính tiền." data-node-label="6. Ghi nhận tạm giờ OT" tabindex="0" role="button" aria-label="Focus 6. Ghi nhận tạm giờ OT, Ngày thường (Ewd), Mỗi ngày, từng người: ghi nhận" aria-pressed="false" data-node-kind="messagebus" data-node-sublabel="Ngày thường (Ewd)" data-node-context="Mỗi ngày, từng người: ghi nhận" data-node-card="">
-          <title>6. Ghi nhận tạm giờ OT · Ngày thường (Ewd) · Mỗi ngày, từng người: ghi nhận</title>
+        <g id="node-otday" data-node-id="otday" data-node-detail="Upload &amp; Support và Commerce Operations: làm quá giờ chuẩn ngày thường là được ghi nhận tạm OT, không cần đơn; OT remote ở nhà vẫn cần đơn duyệt. Các nhóm còn lại: cần đơn đã duyệt. Đây là số tạm, chưa bù công và chưa tính tiền." data-node-label="6. Ghi nhận tạm giờ OT" tabindex="0" role="button" aria-label="Focus 6. Ghi nhận tạm giờ OT, Ngày thường (Ewd), Bước 2 đến 6: Mỗi ngày, ghi nhận kết quả" aria-pressed="false" data-node-kind="messagebus" data-node-sublabel="Ngày thường (Ewd)" data-node-context="Bước 2 đến 6: Mỗi ngày, ghi nhận kết quả" data-node-card="">
+          <title>6. Ghi nhận tạm giờ OT · Ngày thường (Ewd) · Bước 2 đến 6: Mỗi ngày, ghi nhận kết quả</title>
           <rect x="1173.1999999999998" y="356" width="156" height="52" rx="8" class="c-mask"/>
           <rect x="1173.1999999999998" y="356" width="156" height="52" rx="8" class="c-messagebus" data-animate="node" style="--step:5" stroke-width="1.5"/>
           <text data-node-label="" data-detail-anchor="" x="1185.1999999999998" y="377.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="138" textLength="138" lengthAdjust="spacingAndGlyphs">6. Ghi nhận tạm giờ OT</text>
           <text data-detail="context" x="1185.1999999999998" y="394" class="t-muted" font-size="8" text-anchor="start" data-card-width="138">Ngày thường (Ewd)</text>
         </g>
 
-        <g id="node-full" data-node-id="full" data-node-detail="Đã ghi đủ mọi ngày trong tháng của từng người." data-node-label="Đủ ngày trong tháng?" tabindex="0" role="button" aria-label="Focus Đủ ngày trong tháng?, Khép ngày" aria-pressed="false" data-node-kind="frontend" data-node-context="Khép ngày" data-node-card="">
-          <title>Đủ ngày trong tháng? · Khép ngày</title>
+        <g id="node-full" data-node-id="full" data-node-detail="Đã ghi công cho tất cả các ngày trong tháng của từng người chưa? Chưa thì quay lại Bước 2 cho ngày kế tiếp." data-node-label="Đã ghi hết tháng?" tabindex="0" role="button" aria-label="Focus Đã ghi hết tháng?, Khép ngày" aria-pressed="false" data-node-kind="frontend" data-node-context="Khép ngày" data-node-card="">
+          <title>Đã ghi hết tháng? · Khép ngày</title>
           <rect x="62.80000000000001" y="476" width="160" height="72" rx="8" class="c-mask" style="fill:transparent;stroke:transparent;"/>
           <rect x="62.80000000000001" y="476" width="160" height="72" rx="8" class="c-frontend" data-animate="node" style="fill:transparent;stroke:transparent;--step:12" stroke-width="1.5"/>
           <path d="M142.8 476L222.8 512L142.8 548L62.80000000000001 512Z" class="c-mask"/>
           <path d="M142.8 476L222.8 512L142.8 548L62.80000000000001 512Z" class="c-frontend" stroke-width="1.5" stroke-linejoin="round"/>
-          <text data-node-label="" x="142.8" y="516" class="t-primary" font-size="11" font-weight="600" text-anchor="middle" data-card-width="142">Đủ ngày trong tháng?</text>
+          <text data-node-label="" x="142.8" y="516" class="t-primary" font-size="11" font-weight="600" text-anchor="middle" data-card-width="142">Đã ghi hết tháng?</text>
         </g>
 
         <g id="node-done" data-node-id="done" data-node-label="Xong công của ngày" tabindex="0" role="button" aria-label="Focus Xong công của ngày, Mọi nhánh nhập về đây, Khép ngày" aria-pressed="false" data-node-kind="backend" data-node-sublabel="Mọi nhánh nhập về đây" data-node-context="Khép ngày" data-node-card="">
@@ -7831,16 +7831,16 @@ fill · Bù công thiếu bằng OT — Tỷ lệ 1 giờ bù 1 giờ. Không d�
           <text data-detail="context" x="775.5999999999999" y="524" class="t-muted" font-size="8" text-anchor="start" data-card-width="138">Mọi nhánh nhập về đây</text>
         </g>
 
-        <g id="node-check" data-node-id="check" data-node-detail="Làm từ ngày 01 tháng sau. Lọc dòng chờ, dòng thiếu giờ, dòng sai lịch, hỏi lại nhân sự và HOD." data-node-label="7. Đối soát" tabindex="0" role="button" aria-label="Focus 7. Đối soát, Bổ sung đơn, rà cả OT tạm, Cuối tháng: đối soát và chốt" aria-pressed="false" data-node-kind="backend" data-node-sublabel="Bổ sung đơn, rà cả OT tạm" data-node-context="Cuối tháng: đối soát và chốt" data-node-card="">
-          <title>7. Đối soát · Bổ sung đơn, rà cả OT tạm · Cuối tháng: đối soát và chốt</title>
+        <g id="node-check" data-node-id="check" data-node-detail="Làm từ ngày 01 tháng sau. Lọc dòng chờ, dòng thiếu giờ, dòng sai lịch, hỏi lại nhân sự và HOD." data-node-label="7. Đối soát" tabindex="0" role="button" aria-label="Focus 7. Đối soát, Bổ sung đơn, rà cả OT tạm, Bước 7 đến 9: Cuối tháng, đối soát và khóa" aria-pressed="false" data-node-kind="backend" data-node-sublabel="Bổ sung đơn, rà cả OT tạm" data-node-context="Bước 7 đến 9: Cuối tháng, đối soát và khóa" data-node-card="">
+          <title>7. Đối soát · Bổ sung đơn, rà cả OT tạm · Bước 7 đến 9: Cuối tháng, đối soát và khóa</title>
           <rect x="64.80000000000001" y="616" width="156" height="52" rx="8" class="c-mask"/>
           <rect x="64.80000000000001" y="616" width="156" height="52" rx="8" class="c-backend" data-animate="node" style="--step:12" stroke-width="1.5"/>
           <text data-node-label="" data-detail-anchor="" x="76.80000000000001" y="637.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="138">7. Đối soát</text>
           <text data-detail="context" x="76.80000000000001" y="654" class="t-muted" font-size="8" text-anchor="start" data-card-width="138">Bổ sung đơn, rà cả OT tạm</text>
         </g>
 
-        <g id="node-fix" data-node-id="fix" data-node-detail="Ngày nào có thay đổi thì tính lại ngày đó từ Bước 2." data-node-label="Có ngày phải sửa?" tabindex="0" role="button" aria-label="Focus Có ngày phải sửa?, Cuối tháng: đối soát và chốt" aria-pressed="false" data-node-kind="frontend" data-node-context="Cuối tháng: đối soát và chốt" data-node-card="">
-          <title>Có ngày phải sửa? · Cuối tháng: đối soát và chốt</title>
+        <g id="node-fix" data-node-id="fix" data-node-detail="Ngày nào có thay đổi thì tính lại ngày đó từ Bước 2." data-node-label="Có ngày phải sửa?" tabindex="0" role="button" aria-label="Focus Có ngày phải sửa?, Bước 7 đến 9: Cuối tháng, đối soát và khóa" aria-pressed="false" data-node-kind="frontend" data-node-context="Bước 7 đến 9: Cuối tháng, đối soát và khóa" data-node-card="">
+          <title>Có ngày phải sửa? · Bước 7 đến 9: Cuối tháng, đối soát và khóa</title>
           <rect x="299.2" y="606" width="160" height="72" rx="8" class="c-mask" style="fill:transparent;stroke:transparent;"/>
           <rect x="299.2" y="606" width="160" height="72" rx="8" class="c-frontend" data-animate="node" style="fill:transparent;stroke:transparent;--step:12" stroke-width="1.5"/>
           <path d="M379.2 606L459.2 642L379.2 678L299.2 642Z" class="c-mask"/>
@@ -7848,16 +7848,16 @@ fill · Bù công thiếu bằng OT — Tỷ lệ 1 giờ bù 1 giờ. Không d�
           <text data-node-label="" x="379.2" y="646" class="t-primary" font-size="11" font-weight="600" text-anchor="middle" data-card-width="142">Có ngày phải sửa?</text>
         </g>
 
-        <g id="node-sum" data-node-id="sum" data-node-label="8. Cộng công cả tháng" tabindex="0" role="button" aria-label="Focus 8. Cộng công cả tháng, Công làm + phép + lễ, Cuối tháng: đối soát và chốt" aria-pressed="false" data-node-kind="backend" data-node-sublabel="Công làm + phép + lễ" data-node-context="Cuối tháng: đối soát và chốt" data-node-card="">
-          <title>8. Cộng công cả tháng · Công làm + phép + lễ · Cuối tháng: đối soát và chốt</title>
+        <g id="node-sum" data-node-id="sum" data-node-label="8. Cộng công cả tháng" tabindex="0" role="button" aria-label="Focus 8. Cộng công cả tháng, Công làm + phép + lễ, Bước 7 đến 9: Cuối tháng, đối soát và khóa" aria-pressed="false" data-node-kind="backend" data-node-sublabel="Công làm + phép + lễ" data-node-context="Bước 7 đến 9: Cuối tháng, đối soát và khóa" data-node-card="">
+          <title>8. Cộng công cả tháng · Công làm + phép + lễ · Bước 7 đến 9: Cuối tháng, đối soát và khóa</title>
           <rect x="513.5999999999999" y="616" width="156" height="52" rx="8" class="c-mask"/>
           <rect x="513.5999999999999" y="616" width="156" height="52" rx="8" class="c-backend" data-animate="node" style="--step:12" stroke-width="1.5"/>
           <text data-node-label="" data-detail-anchor="" x="525.5999999999999" y="637.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="138" textLength="138" lengthAdjust="spacingAndGlyphs">8. Cộng công cả tháng</text>
           <text data-detail="context" x="525.5999999999999" y="654" class="t-muted" font-size="8" text-anchor="start" data-card-width="138">Công làm + phép + lễ</text>
         </g>
 
-        <g id="node-enough" data-node-id="enough" data-node-detail="So tổng công của tháng với công chuẩn." data-node-label="Đủ công chuẩn?" tabindex="0" role="button" aria-label="Focus Đủ công chuẩn?, Cuối tháng: đối soát và chốt" aria-pressed="false" data-node-kind="frontend" data-node-context="Cuối tháng: đối soát và chốt" data-node-card="">
-          <title>Đủ công chuẩn? · Cuối tháng: đối soát và chốt</title>
+        <g id="node-enough" data-node-id="enough" data-node-detail="So tổng công của tháng với công chuẩn." data-node-label="Đủ công chuẩn?" tabindex="0" role="button" aria-label="Focus Đủ công chuẩn?, Bước 7 đến 9: Cuối tháng, đối soát và khóa" aria-pressed="false" data-node-kind="frontend" data-node-context="Bước 7 đến 9: Cuối tháng, đối soát và khóa" data-node-card="">
+          <title>Đủ công chuẩn? · Bước 7 đến 9: Cuối tháng, đối soát và khóa</title>
           <rect x="761.5999999999999" y="606" width="160" height="72" rx="8" class="c-mask" style="fill:transparent;stroke:transparent;"/>
           <rect x="761.5999999999999" y="606" width="160" height="72" rx="8" class="c-frontend" data-animate="node" style="fill:transparent;stroke:transparent;--step:12" stroke-width="1.5"/>
           <path d="M841.5999999999999 606L921.5999999999999 642L841.5999999999999 678L761.5999999999999 642Z" class="c-mask"/>
@@ -7865,32 +7865,32 @@ fill · Bù công thiếu bằng OT — Tỷ lệ 1 giờ bù 1 giờ. Không d�
           <text data-node-label="" x="841.5999999999999" y="646" class="t-primary" font-size="11" font-weight="600" text-anchor="middle" data-card-width="142">Đủ công chuẩn?</text>
         </g>
 
-        <g id="node-otfinal" data-node-id="otfinal" data-node-detail="Ewd còn dư trả 150%, Ewe còn dư trả 200%. Eph không bù trừ gì: thiếu công chuẩn vẫn được tính đủ OT ngày lễ 300%." data-node-label="Chốt OT chính thức" tabindex="0" role="button" aria-label="Focus Chốt OT chính thức, Ewd, Ewe còn dư; đủ Eph, Cuối tháng: đối soát và chốt" aria-pressed="false" data-node-kind="messagebus" data-node-sublabel="Ewd, Ewe còn dư; đủ Eph" data-node-context="Cuối tháng: đối soát và chốt" data-node-card="">
-          <title>Chốt OT chính thức · Ewd, Ewe còn dư; đủ Eph · Cuối tháng: đối soát và chốt</title>
+        <g id="node-otfinal" data-node-id="otfinal" data-node-detail="Ewd còn dư trả 150%, Ewe còn dư trả 200%. Eph không bù trừ gì: thiếu công chuẩn vẫn được tính đủ OT ngày lễ 300%." data-node-label="Chốt OT chính thức" tabindex="0" role="button" aria-label="Focus Chốt OT chính thức, Ewd, Ewe còn dư; đủ Eph, Bước 7 đến 9: Cuối tháng, đối soát và khóa" aria-pressed="false" data-node-kind="messagebus" data-node-sublabel="Ewd, Ewe còn dư; đủ Eph" data-node-context="Bước 7 đến 9: Cuối tháng, đối soát và khóa" data-node-card="">
+          <title>Chốt OT chính thức · Ewd, Ewe còn dư; đủ Eph · Bước 7 đến 9: Cuối tháng, đối soát và khóa</title>
           <rect x="965.5999999999999" y="616" width="156" height="52" rx="8" class="c-mask"/>
           <rect x="965.5999999999999" y="616" width="156" height="52" rx="8" class="c-messagebus" data-animate="node" style="--step:12" stroke-width="1.5"/>
           <text data-node-label="" data-detail-anchor="" x="977.5999999999999" y="637.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="138">Chốt OT chính thức</text>
           <text data-detail="context" x="977.5999999999999" y="654" class="t-muted" font-size="8" text-anchor="start" data-card-width="138">Ewd, Ewe còn dư; đủ Eph</text>
         </g>
 
-        <g id="node-lock" data-node-id="lock" data-node-detail="Khóa ngày 03 hoặc 04. Đơn quên chấm công đến lúc khóa vẫn chưa được duyệt thì ghi 0 công." data-node-label="9. Khóa bảng công" tabindex="0" role="button" aria-label="Focus 9. Khóa bảng công, Còn chờ duyệt: 0 công, Cuối tháng: đối soát và chốt" aria-pressed="false" data-node-kind="backend" data-node-sublabel="Còn chờ duyệt: 0 công" data-node-context="Cuối tháng: đối soát và chốt" data-node-card="">
-          <title>9. Khóa bảng công · Còn chờ duyệt: 0 công · Cuối tháng: đối soát và chốt</title>
+        <g id="node-lock" data-node-id="lock" data-node-detail="Khóa ngày 03 hoặc 04. Đơn quên chấm công đến lúc khóa vẫn chưa được duyệt thì ghi 0 công." data-node-label="9. Khóa bảng công" tabindex="0" role="button" aria-label="Focus 9. Khóa bảng công, Còn chờ duyệt: 0 công, Bước 7 đến 9: Cuối tháng, đối soát và khóa" aria-pressed="false" data-node-kind="backend" data-node-sublabel="Còn chờ duyệt: 0 công" data-node-context="Bước 7 đến 9: Cuối tháng, đối soát và khóa" data-node-card="">
+          <title>9. Khóa bảng công · Còn chờ duyệt: 0 công · Bước 7 đến 9: Cuối tháng, đối soát và khóa</title>
           <rect x="1173.1999999999998" y="616" width="156" height="52" rx="8" class="c-mask"/>
           <rect x="1173.1999999999998" y="616" width="156" height="52" rx="8" class="c-backend" data-animate="node" style="--step:12" stroke-width="1.5"/>
           <text data-node-label="" data-detail-anchor="" x="1185.1999999999998" y="637.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="138">9. Khóa bảng công</text>
           <text data-detail="context" x="1185.1999999999998" y="654" class="t-muted" font-size="8" text-anchor="start" data-card-width="138">Còn chờ duyệt: 0 công</text>
         </g>
 
-        <g id="node-fill" data-node-id="fill" data-node-detail="Tỷ lệ 1 giờ bù 1 giờ. Không dùng OT ngày lễ. Hết OT mà vẫn thiếu thì giữ nguyên số công thiếu." data-node-label="Bù công thiếu bằng OT" tabindex="0" role="button" aria-label="Focus Bù công thiếu bằng OT, Ewe, rồi Ewd; không dùng Eph, Cuối tháng: bù công, chuyển lương" aria-pressed="false" data-node-kind="messagebus" data-node-sublabel="Ewe, rồi Ewd; không dùng Eph" data-node-context="Cuối tháng: bù công, chuyển lương" data-node-card="">
-          <title>Bù công thiếu bằng OT · Ewe, rồi Ewd; không dùng Eph · Cuối tháng: bù công, chuyển lương</title>
+        <g id="node-fill" data-node-id="fill" data-node-detail="Tỷ lệ 1 giờ bù 1 giờ. Không dùng OT ngày lễ. Hết OT mà vẫn thiếu thì giữ nguyên số công thiếu." data-node-label="Bù công thiếu bằng OT" tabindex="0" role="button" aria-label="Focus Bù công thiếu bằng OT, Ewe, rồi Ewd; không dùng Eph, Bước 8 và 9: Bù công, chuyển tính lương" aria-pressed="false" data-node-kind="messagebus" data-node-sublabel="Ewe, rồi Ewd; không dùng Eph" data-node-context="Bước 8 và 9: Bù công, chuyển tính lương" data-node-card="">
+          <title>Bù công thiếu bằng OT · Ewe, rồi Ewd; không dùng Eph · Bước 8 và 9: Bù công, chuyển tính lương</title>
           <rect x="763.5999999999999" y="746" width="156" height="52" rx="8" class="c-mask"/>
           <rect x="763.5999999999999" y="746" width="156" height="52" rx="8" class="c-messagebus" data-animate="node" style="--step:12" stroke-width="1.5"/>
           <text data-node-label="" data-detail-anchor="" x="775.5999999999999" y="767.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="138" textLength="138" lengthAdjust="spacingAndGlyphs">Bù công thiếu bằng OT</text>
           <text data-detail="context" x="775.5999999999999" y="784" class="t-muted" font-size="8" text-anchor="start" data-card-width="138">Ewe, rồi Ewd; không dùng Eph</text>
         </g>
 
-        <g id="node-end" data-node-id="end" data-node-label="Kết thúc" tabindex="0" role="button" aria-label="Focus Kết thúc, Chuyển tính lương, Cuối tháng: bù công, chuyển lương" aria-pressed="false" data-node-kind="external" data-node-sublabel="Chuyển tính lương" data-node-context="Cuối tháng: bù công, chuyển lương" data-node-card="">
-          <title>Kết thúc · Chuyển tính lương · Cuối tháng: bù công, chuyển lương</title>
+        <g id="node-end" data-node-id="end" data-node-label="Kết thúc" tabindex="0" role="button" aria-label="Focus Kết thúc, Chuyển tính lương, Bước 8 và 9: Bù công, chuyển tính lương" aria-pressed="false" data-node-kind="external" data-node-sublabel="Chuyển tính lương" data-node-context="Bước 8 và 9: Bù công, chuyển tính lương" data-node-card="">
+          <title>Kết thúc · Chuyển tính lương · Bước 8 và 9: Bù công, chuyển tính lương</title>
           <rect x="1173.1999999999998" y="746" width="156" height="52" rx="8" class="c-mask" style="rx:26px;ry:26px;"/>
           <rect x="1173.1999999999998" y="746" width="156" height="52" rx="8" class="c-external" data-animate="node" style="rx:26px;ry:26px;--step:12" stroke-width="1.5"/>
           <text data-node-label="" data-detail-anchor="" x="1185.1999999999998" y="767.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="138">Kết thúc</text>
@@ -7977,9 +7977,9 @@ fill · Bù công thiếu bằng OT — Tỷ lệ 1 giờ bù 1 giờ. Không d�
           <rect x="1158.1" y="282" width="67.6" height="14" rx="7" class="c-mask c-pill c-pill-default"/>
           <text x="1191.8999999999999" y="292" class="t-muted" font-size="8" text-anchor="middle">có: điền giờ</text>
         </g>
-        <g data-detail="context" data-edge-from="full" data-edge-to="check" data-edge-label="đủ" data-edge-key="22" data-edge-id="p1">
+        <g data-detail="context" data-edge-from="full" data-edge-to="check" data-edge-label="rồi" data-edge-key="22" data-edge-id="p1">
           <rect x="27.400000000000006" y="622" width="30" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="42.400000000000006" y="632" class="t-edge-emphasis" font-size="8" text-anchor="middle">đủ</text>
+          <text x="42.400000000000006" y="632" class="t-edge-emphasis" font-size="8" text-anchor="middle">rồi</text>
         </g>
         <g data-detail="context" data-edge-from="check" data-edge-to="fix" data-edge-label="rà xong" data-edge-key="23" data-edge-id="p2">
           <rect x="238.2" y="622" width="43.6" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
@@ -8320,18 +8320,29 @@ fill · Bù công thiếu bằng OT — Tỷ lệ 1 giờ bù 1 giờ. Không d�
 .ls-step summary{cursor:pointer;font-weight:600;margin-bottom:.4rem}
 html[data-embed="true"] .ls-details,html[data-present="true"] .ls-details{display:none}
 @media (max-width:640px){.ls-step{padding:1rem}}
+.ls-group{margin:1.75rem 0 .9rem!important}
 </style>
 <section class="ls-details" id="chi-tiet" lang="vi">
-<h2>Phần 2. Chi tiết các bước</h2>
-<nav class="ls-nav" aria-label="Đi tới từng bước"><a href="#ct-0" title="Bước 0 và 1. Thiết lập lịch, ca và công chuẩn tháng">Bước 0 và 1</a><a href="#ct-1" title="Bước 2. Xác định loại ngày">Bước 2</a><a href="#ct-2" title="Bước 3. Xét đơn nghỉ">Bước 3</a><a href="#ct-3" title="Bước 4. Lấy giờ vào, giờ ra">Bước 4</a><a href="#ct-4" title="Bước 5. Tính công ngày">Bước 5</a><a href="#ct-5" title="Bước 6. Ghi nhận tạm giờ OT vào 3 ngăn như OT Policy">Bước 6</a><a href="#ct-6" title="Bước 7. Đối soát">Bước 7</a><a href="#ct-7" title="Bước 8. Cộng công tháng và bù phần thiếu">Bước 8</a><a href="#ct-8" title="Bước 9. Khóa bảng công">Bước 9</a><a href="#ct-9" title="Một số câu hỏi Q&amp;A">Q&amp;A</a></nav>
-<article class="ls-step" id="ct-0"><h3>Bước 0 và 1. Thiết lập lịch, ca và công chuẩn tháng</h3>
+<h2>Version 28Dec2026 – Quy trình ghi nhận công và OT</h2>
+<p><strong>Bản hiện hành, dùng để tra cứu.</strong> Trong tháng ghi công từng ngày và chỉ ghi nhận tạm giờ OT; cuối tháng đối soát, bù công thiếu rồi mới chốt OT.</p>
+<nav class="ls-nav" aria-label="Đi tới từng phần"><a href="#ct-0" title="Thay đổi so với bản trước">Thay đổi so với bản trước</a><a href="#ct-1" title="Mục đích và từ dùng">Mục đích và từ dùng</a><a href="#ct-2" title="Phần 1. Lưu đồ">Phần 1</a><a href="#ct-4" title="Bước 0. Thiết lập lịch và ca">Bước 0</a><a href="#ct-5" title="Bước 1. Lấy công chuẩn tháng">Bước 1</a><a href="#ct-6" title="Bước 2. Xác định loại ngày">Bước 2</a><a href="#ct-7" title="Bước 3. Xét đơn nghỉ">Bước 3</a><a href="#ct-8" title="Bước 4. Lấy giờ vào, giờ ra">Bước 4</a><a href="#ct-9" title="Bước 5. Tính công ngày">Bước 5</a><a href="#ct-10" title="Bước 6. Ghi nhận tạm giờ OT vào 3 ngăn">Bước 6</a><a href="#ct-11" title="Bước 7. Đối soát">Bước 7</a><a href="#ct-12" title="Bước 8. Cộng công tháng và bù phần thiếu">Bước 8</a><a href="#ct-13" title="Bước 9. Khóa bảng công">Bước 9</a><a href="#ct-14" title="Q&amp;A">Q&amp;A</a></nav>
+<article class="ls-step" id="ct-0"><h3>Thay đổi so với bản trước</h3>
+<div class="ls-table"><table><thead><tr><th>Chỗ sửa</th><th>Bản 26Dec2026</th><th>Bản 28Dec2026</th><th>Lý do</th></tr></thead><tbody><tr><td>Thứ tự bước</td><td>Bước 1 gồm cả thiết lập và công chuẩn</td><td>Bước 0: thiết lập, làm một lần. Bước 1: lấy công chuẩn, làm mỗi tháng</td><td>Thiết lập không phải việc hằng ngày</td></tr><tr><td>Bước 2</td><td>Không nói rõ công lễ khi đi làm ngày lễ</td><td>Đi làm ngày lễ vẫn giữ 1 công lễ, cộng thêm OT 300%</td><td>HRD xác nhận</td></tr><tr><td>Bước 6</td><td>Ghi giờ làm thêm</td><td>Ghi nhận tạm giờ OT</td><td>Cuối tháng còn đối soát và bù trừ</td></tr><tr><td>Bước 6, ví dụ 5</td><td>Facebook Marketing 8:00–15:30: 4 giờ, 0,75 công</td><td>6 giờ, 1 công, về sớm 2 giờ</td><td>Khớp quy tắc đủ 6 giờ ở Bước 5</td></tr><tr><td>Q&amp;A 1</td><td>Upload &amp; Support, Commerce Operations được vượt 1 công mỗi ngày</td><td>Mọi team tối đa 1 công mỗi ngày, phần vượt ghi OT tạm</td><td>Khớp Bước 5 và Bước 6</td></tr><tr><td>Q&amp;A 2</td><td>Upload &amp; Support làm sau 18:00 cộng vào công</td><td>Ghi nhận tạm OT, cuối tháng bù trừ</td><td>Khớp Bước 6</td></tr><tr><td>Q&amp;A 9</td><td>Đơn duyệt trễ được HRD đồng ý thì ghi nhận</td><td>Giữ nguyên, nhưng ghi bằng dòng điều chỉnh</td><td>Khớp Bước 9: không sửa bản đã khóa</td></tr></tbody></table></div>
+</article>
+<article class="ls-step" id="ct-1"><h3>Mục đích và từ dùng</h3>
+<p>Tài liệu mô tả nguyên tắc và chính sách ghi nhận công của nhân sự tại LeverSphere (LS): ca làm việc theo từng nhóm, cách tính công ngày, nghỉ phép, làm thêm giờ (OT) và chốt công tháng.</p>
+<div class="ls-table"><table><thead><tr><th>Từ dùng trong tài liệu</th><th>Nghĩa</th></tr></thead><tbody><tr><td>Công</td><td>Đơn vị tính ngày làm; làm đủ một ngày là 1 công</td></tr><tr><td>Công chuẩn</td><td>Số công một người phải có trong tháng để nhận đủ lương</td></tr><tr><td>Giờ chuẩn</td><td>Số giờ làm để được 1 công: 8 giờ, riêng Facebook Marketing 6 giờ</td></tr><tr><td>OT</td><td>Giờ làm thêm ngoài giờ chuẩn, hoặc làm vào ngày nghỉ, ngày lễ</td></tr><tr><td>HOD</td><td>Trưởng bộ phận, người duyệt đơn của nhân sự</td></tr></tbody></table></div>
+</article>
+<article class="ls-step" id="ct-2"><h3>Phần 1. Lưu đồ</h3>
+<p>Đi theo mũi tên từ Bắt đầu. Các bước 2 đến 6 lặp lại cho từng ngày; ô “Đã ghi hết tháng?” chưa thì quay lại Bước 2 cho ngày kế tiếp, rồi thì sang Bước 7.</p>
+<div class="ls-table"><table><thead><tr><th>Ký hiệu</th><th>Ý nghĩa</th></tr></thead><tbody><tr><td>Khung bo tròn</td><td>Bắt đầu hoặc kết thúc</td></tr><tr><td>Hình chữ nhật</td><td>Việc phải làm</td></tr><tr><td>Hình thoi</td><td>Câu hỏi, mỗi mũi tên ra là một câu trả lời</td></tr></tbody></table></div>
+</article>
+<h2 class="ls-group">Phần 2. Chi tiết các bước</h2>
+<article class="ls-step" id="ct-4"><h3>Bước 0. Thiết lập lịch và ca</h3>
 <p>Ca và quy tắc của mỗi người thiết lập một lần rồi giữ nguyên qua các tháng. Chỉ cập nhật khi có thay đổi:</p>
 <ul><li><strong>Ca, quy tắc riêng:</strong> khi có yêu cầu thay đổi.
 </li><li><strong>Danh mục nhân sự:</strong> khi có người vào, nghỉ việc, đổi team hoặc đổi cấp bậc.
-</li><li><strong>Công chuẩn:</strong> lấy theo đúng tháng trong Working Calendar, vì số ngày làm việc mỗi tháng khác nhau.
 </li></ul>
-<p><strong>Lịch tháng.</strong> Ngày làm việc là thứ Hai đến thứ Sáu và thứ Bảy cách tuần. Lấy Working Calendar của công ty để đánh dấu thứ Bảy làm việc, 12 ngày lễ trong năm và ngày nghỉ bù.</p>
-<p><strong>Công chuẩn.</strong> Đếm số ngày làm việc của tháng theo lịch. Ngày lễ rơi vào ngày làm việc vẫn đếm.</p>
 <p><strong>Danh mục nhân sự.</strong> Mỗi người một dòng: mã chấm công, tên, team, cấp bậc, ngày vào, HOD duyệt đơn, ca. Người mới phải được khai báo trước ngày đi làm đầu tiên.</p>
 <p><strong>Bảng công gồm hai sheet Excel</strong>:</p>
 <div class="ls-table"><table><thead><tr><th>Sheet</th><th>Mỗi dòng là</th><th>Các cột</th></tr></thead><tbody><tr><td>Ngày</td><td>Một người trong từng ngày</td><td>Mã, ngày, loại ngày, giờ vào, giờ ra, loại đơn, giờ làm, công làm, công phép, công lễ, phút muộn, phút sớm, OT ngày thường, OT ngày nghỉ, OT ngày lễ, ghi chú</td></tr><tr><td>Tháng</td><td>Một người trong cả tháng</td><td>Mã, công chuẩn, tổng công làm, công phép, công lễ, giờ còn thiếu, OT trước khi bù, OT sau khi bù, công chốt</td></tr></tbody></table></div>
@@ -8343,11 +8354,16 @@ html[data-embed="true"] .ls-details,html[data-present="true"] .ls-details{displa
 <div class="ls-table"><table><thead><tr><th>Kiểm tra</th><th>Cách xem</th></tr></thead><tbody><tr><td>Giờ ra</td><td>Giờ ra sớm nhất để đủ công = giờ vào + giờ chuẩn + 1,5 giờ nghỉ trưa</td></tr><tr><td>Mốc tính đi muộn</td><td>Lấy theo mốc cuối của khung giờ vào mới</td></tr><tr><td>Mốc bắt đầu tính làm thêm</td><td>Upload &amp; Support đang gắn với 18:00, phải đổi theo giờ ra mới</td></tr><tr><td>Người có quy tắc riêng</td><td>Các trường hợp riêng có đổi theo team hay không</td></tr></tbody></table></div>
 <p>Ví dụ: Facebook Marketing đổi khung giờ vào từ 8:00–10:00 thành 8:00–11:00. Vào 11:00 mà vẫn ra 17:30 thì chỉ làm 5 giờ, được 0,83 công. Muốn đủ 1 công, phải ra từ 18:30.</p>
 </article>
-<article class="ls-step" id="ct-1"><h3>Bước 2. Xác định loại ngày</h3>
-<p>Mỗi ngày của từng nhân sự thuộc một loại ngày theo lịch tháng, và loại ngày quyết định cách ghi công.</p>
-<div class="ls-table"><table><thead><tr><th>Loại ngày</th><th>Cách ghi</th></tr></thead><tbody><tr><td>Ngày làm việc</td><td>Sang Bước 3</td></tr><tr><td>Ngày nghỉ, không đi làm</td><td>Để trống, không ghi 0 công</td></tr><tr><td>Ngày lễ rơi vào ngày làm việc</td><td>1 công lễ</td></tr><tr><td>Ngày nghỉ hoặc ngày lễ nhưng có đi làm</td><td>Không ghi công làm; ghi toàn bộ giờ làm vào cột OT ngày nghỉ (tính 200%) hoặc OT ngày lễ (tính 300%), theo điều kiện ở Bước 6</td></tr><tr><td>Ngày nghỉ bù (ví dụ ngày nghỉ lễ trùng ngày nghỉ =&gt; nghỉ bù sang ngày làm việc)</td><td>Không ghi công làm; ghi toàn bộ giờ làm vào cột OT ngày nghỉ (tính 200%) hoặc OT ngày lễ (tính 300%)</td></tr></tbody></table></div>
+<article class="ls-step" id="ct-5"><h3>Bước 1. Lấy công chuẩn tháng</h3>
+<p>Lấy theo đúng tháng trong Working Calendar, vì số ngày làm việc mỗi tháng khác nhau.</p>
+<p><strong>Lịch tháng.</strong> Ngày làm việc là thứ Hai đến thứ Sáu và thứ Bảy cách tuần. Lấy Working Calendar của công ty để đánh dấu thứ Bảy làm việc, 12 ngày lễ trong năm và ngày nghỉ bù.</p>
+<p><strong>Công chuẩn.</strong> Đếm số ngày làm việc của tháng theo lịch. Ngày lễ rơi vào ngày làm việc vẫn đếm.</p>
 </article>
-<article class="ls-step" id="ct-2"><h3>Bước 3. Xét đơn nghỉ</h3>
+<article class="ls-step" id="ct-6"><h3>Bước 2. Xác định loại ngày</h3>
+<p>Mỗi ngày của từng nhân sự thuộc một loại ngày theo lịch tháng, và loại ngày quyết định cách ghi công.</p>
+<div class="ls-table"><table><thead><tr><th>Loại ngày</th><th>Cách ghi</th></tr></thead><tbody><tr><td>Ngày làm việc</td><td>Sang Bước 3</td></tr><tr><td>Ngày nghỉ, không đi làm</td><td>Để trống, không ghi 0 công</td></tr><tr><td>Ngày lễ rơi vào ngày làm việc</td><td>1 công lễ</td></tr><tr><td>Ngày nghỉ hoặc ngày lễ nhưng có đi làm</td><td>Không ghi công làm; ngày lễ vẫn giữ 1 công lễ; ghi toàn bộ giờ làm vào cột OT ngày nghỉ (tính 200%) hoặc OT ngày lễ (tính 300%), theo điều kiện ở Bước 6</td></tr><tr><td>Ngày nghỉ bù (ví dụ ngày nghỉ lễ trùng ngày nghỉ =&gt; nghỉ bù sang ngày làm việc)</td><td>Không ghi công làm; ghi toàn bộ giờ làm vào cột OT ngày nghỉ (tính 200%) hoặc OT ngày lễ (tính 300%)</td></tr></tbody></table></div>
+</article>
+<article class="ls-step" id="ct-7"><h3>Bước 3. Xét đơn nghỉ</h3>
 <p>Xét đơn cho mọi ngày làm việc, kể cả khi ngày đó đã đủ giờ vào, giờ ra và kể cả nhóm Auto. Chỉ đơn đã được HOD duyệt mới có giá trị.</p>
 <div class="ls-table"><table><thead><tr><th>Đơn</th><th>Cách ghi</th></tr></thead><tbody><tr><td>Phép năm cả ngày</td><td>1 công phép</td></tr><tr><td>Phép năm nửa ngày</td><td>0,5 công phép, rồi tính tiếp buổi còn lại</td></tr><tr><td>Nghỉ việc riêng có lương : bản thân kết hôn 3 ngày; con kết hôn 1 ngày; cha mẹ hai bên, vợ hoặc chồng, con mất 3 ngày</td><td>1 công phép mỗi ngày, ghi rõ lý do; không trừ phép năm</td></tr><tr><td>Đi công tác, đào tạo nghiệp vụ</td><td>Được tính là giờ làm; ghi nhận công theo đơn được duyệt (theo giờ trên đơn submit)</td></tr><tr><td>Nghỉ không lương</td><td>0 công</td></tr><tr><td>Nghỉ ốm, thai sản hưởng bảo hiểm xã hội</td><td>0 công, ghi rõ lý do</td></tr><tr><td>Đơn chưa duyệt</td><td>Chưa ghi, đánh dấu “chờ” và hỏi lại ở Bước 7</td></tr></tbody></table></div>
 <p>Quy định phép năm để kiểm tra đơn:</p>
@@ -8360,13 +8376,13 @@ html[data-embed="true"] .ls-details,html[data-present="true"] .ls-details{displa
 </li><li>Danh sách nhân sự thuộc từng nhóm đang nằm trong phần mềm nhân sự.
 </li></ul>
 </article>
-<article class="ls-step" id="ct-3"><h3>Bước 4. Lấy giờ vào, giờ ra</h3>
+<article class="ls-step" id="ct-8"><h3>Bước 4. Lấy giờ vào, giờ ra</h3>
 <p><strong>Nhóm Auto:</strong> ghi 1 công làm cho mỗi ngày làm việc không có đơn nghỉ, rồi chuyển sang ngày tiếp theo.</p>
 <p><strong>Những người còn lại:</strong> lấy lần chấm sớm nhất làm giờ vào, lần chấm muộn nhất làm giờ ra. Làm tại văn phòng thì lấy từ máy quét khuôn mặt ở cửa; làm remote thì lấy từ lần chấm online đầu ca và cuối ca.</p>
 <p><strong>Thiếu một trong hai mốc giờ</strong> thì chưa được tính công:</p>
 <div class="ls-table"><table><thead><tr><th>Đơn quên chấm công</th><th>Cách ghi</th></tr></thead><tbody><tr><td>HOD đã duyệt</td><td>Điền giờ ghi trong đơn, rồi sang Bước 5</td></tr><tr><td>Chưa có đơn, hoặc đơn chưa duyệt</td><td>Đánh dấu “chờ”, nhắc nhân sự và HOD</td></tr><tr><td>Đến lúc khóa công vẫn chưa được duyệt</td><td>0 công</td></tr></tbody></table></div>
 </article>
-<article class="ls-step" id="ct-4"><h3>Bước 5. Tính công ngày</h3>
+<article class="ls-step" id="ct-9"><h3>Bước 5. Tính công ngày</h3>
 <ol><li>Giờ làm = giờ ra − giờ vào − 1,5 giờ nghỉ trưa. Nếu chỉ làm một buổi, không đi qua giờ nghỉ trưa, thì không trừ 1,5 giờ, nếu giờ làm việc có giao với giờ trưa thì trừ phần giờ giao giờ trưa ra.
 </li><li>Công làm = giờ làm ÷ giờ chuẩn của ca, lấy hai chữ số thập phân.
 </li><li>Một ngày tối đa 1 công, gồm cả công phép nửa ngày. Giờ vượt không cộng vào công, để xét ở Bước 6.
@@ -8380,7 +8396,8 @@ html[data-embed="true"] .ls-details,html[data-present="true"] .ls-details{displa
 </li><li><strong>Lao động nữ nuôi con dưới 12 tháng tuổi:</strong> được nghỉ 60 phút mỗi ngày. Cộng lại phần giờ nghỉ này, tối đa 1 giờ, vào giờ làm.
 </li></ul>
 </article>
-<article class="ls-step" id="ct-5"><h3>Bước 6. Ghi nhận tạm giờ OT vào 3 ngăn như OT Policy</h3>
+<article class="ls-step" id="ct-10"><h3>Bước 6. Ghi nhận tạm giờ OT vào 3 ngăn</h3>
+<p>Căn cứ: Leversphere OT Policy (Updated 16Apr2026), áp dụng từ 5/2026.</p>
 <p>Trong tháng chỉ ghi nhận giờ làm thêm, chưa bù công và chưa tính tiền. Giờ làm thêm được Line Manager duyệt thì ghi vào một trong ba ngăn:</p>
 <div class="ls-table"><table><thead><tr><th>Ngăn</th><th>Gồm những giờ nào</th><th>Xử lý sau khi chốt công</th></tr></thead><tbody><tr><td>OT ngày thường (Ewd)</td><td>Làm thêm vào ngày làm việc</td><td>Bù công thiếu sau Ewe; phần còn dư trả 150%</td></tr><tr><td>OT ngày nghỉ (Ewe)</td><td>Làm vào Chủ nhật, thứ Bảy nghỉ theo Working Calendar, hoặc ngày nghỉ bù</td><td>Bù công thiếu trước tiên; phần còn dư trả 200%</td></tr><tr><td>OT ngày lễ (Eph)</td><td>Làm vào ngày lễ, Tết, kể cả khi trùng ngày nghỉ</td><td>Không dùng để bù công; luôn trả 300%</td></tr></tbody></table></div>
 <p>Giờ trong ngăn Ewd và Ewe chưa phải là OT được trả tiền. Chốt công và bù đủ công thiếu xong, phần còn dư mới là OT chính thức.</p>
@@ -8389,9 +8406,9 @@ html[data-embed="true"] .ls-details,html[data-present="true"] .ls-details{displa
 <p>Bảng trên dùng cho ngày làm việc. Ngày nghỉ và ngày lễ thì ghi toàn bộ giờ làm đã được duyệt vào ngăn tương ứng.</p>
 <p>OT phải có sự đồng ý của nhân sự. Tối đa 50% giờ làm bình thường (ngày thường), 12 giờ đối với ngày nghỉ và ngày lễ, 40 giờ mỗi tháng và 200 giờ mỗi năm. Thấy vượt thì báo HOD và HRD, không tự xóa giờ.</p>
 <p><strong>Ví dụ áp dụng.</strong> Kết quả ghi nhận công và OT trong 11 tình huống thường gặp:</p>
-<div class="ls-table"><table><thead><tr><th>#</th><th>Tình huống</th><th>Giờ làm</th><th>Kết quả</th></tr></thead><tbody><tr><td>1</td><td>Design offline, 8:45–17:30</td><td>7,25</td><td>0,91 công; muộn 45 phút</td></tr><tr><td>2</td><td>HR, 8:20–17:50</td><td>8</td><td>1 công</td></tr><tr><td>3</td><td>Technology &amp; Data, 8:40–18:00</td><td>7,83</td><td>0,98 công; không muộn; về sớm 10 phút</td></tr><tr><td>4</td><td>Facebook Marketing, 9:00–17:30</td><td>7</td><td>1 công, vì tối đa 1</td></tr><tr><td>5</td><td>Facebook Marketing, 8:00–15:30</td><td>4</td><td>0.75 công, về sớm 2h (từ 15:30-17:30) nên hiểu là thiếu 2/8 =0.25 công</td></tr><tr><td>6</td><td>Upload &amp; Support, 8:30–19:30, đã được duyệt</td><td>9,5</td><td>1 công và 1,5 giờ OT ngày thường</td></tr><tr><td>7</td><td>Commerce Operations, 8:00–19:30, đã được duyệt</td><td>10</td><td>1 công và 2 giờ OT ngày thường</td></tr><tr><td>8</td><td>Design offline, thứ Bảy nghỉ, 9:00–16:00, đơn OT đã duyệt</td><td>5,5</td><td>0 công làm; 5,5 giờ OT ngày nghỉ</td></tr><tr><td>9</td><td>Ca cố định 8:30–18:00, vào 8:30, quên chấm ra; đơn đã duyệt ghi 18:00</td><td>8</td><td>1 công</td></tr><tr><td>10</td><td>Ca cố định 8:30–18:00, phép buổi sáng, làm 13:30–18:00</td><td>4,5</td><td>0,5 công phép và 0,5 công làm, vì cả ngày tối đa 1</td></tr><tr><td>11</td><td>Nhóm Auto, có đơn phép năm cả ngày</td><td></td><td>1 công phép, không ghi công làm</td></tr></tbody></table></div>
+<div class="ls-table"><table><thead><tr><th>#</th><th>Tình huống</th><th>Giờ làm</th><th>Kết quả</th></tr></thead><tbody><tr><td>1</td><td>Design offline, 8:45–17:30</td><td>7,25</td><td>0,91 công; muộn 45 phút</td></tr><tr><td>2</td><td>HR, 8:20–17:50</td><td>8</td><td>1 công</td></tr><tr><td>3</td><td>Technology &amp; Data, 8:40–18:00</td><td>7,83</td><td>0,98 công; không muộn; về sớm 10 phút</td></tr><tr><td>4</td><td>Facebook Marketing, 9:00–17:30</td><td>7</td><td>1 công, vì tối đa 1</td></tr><tr><td>5</td><td>Facebook Marketing, 8:00–15:30</td><td>6</td><td>1 công, vì làm đủ 6 giờ; về sớm 2 giờ so với 17:30</td></tr><tr><td>6</td><td>Upload &amp; Support, 8:30–19:30, đã được duyệt</td><td>9,5</td><td>1 công và 1,5 giờ OT ngày thường</td></tr><tr><td>7</td><td>Commerce Operations, 8:00–19:30, đã được duyệt</td><td>10</td><td>1 công và 2 giờ OT ngày thường</td></tr><tr><td>8</td><td>Design offline, thứ Bảy nghỉ, 9:00–16:00, đơn OT đã duyệt</td><td>5,5</td><td>0 công làm; 5,5 giờ OT ngày nghỉ</td></tr><tr><td>9</td><td>Ca cố định 8:30–18:00, vào 8:30, quên chấm ra; đơn đã duyệt ghi 18:00</td><td>8</td><td>1 công</td></tr><tr><td>10</td><td>Ca cố định 8:30–18:00, phép buổi sáng, làm 13:30–18:00</td><td>4,5</td><td>0,5 công phép và 0,5 công làm, vì cả ngày tối đa 1</td></tr><tr><td>11</td><td>Nhóm Auto, có đơn phép năm cả ngày</td><td></td><td>1 công phép, không ghi công làm</td></tr></tbody></table></div>
 </article>
-<article class="ls-step" id="ct-6"><h3>Bước 7. Đối soát</h3>
+<article class="ls-step" id="ct-11"><h3>Bước 7. Đối soát</h3>
 <p>Làm từ ngày 01 tháng sau, trước khi cộng công.</p>
 <ol><li>Ngày 01, thông báo hạn chốt công để nhân sự kiểm tra bảng công của mình, gửi bổ sung đơn và HOD duyệt đơn.
 </li><li>Lọc sheet Ngày để tìm dòng đánh dấu “chờ”, dòng thiếu giờ vào hoặc giờ ra, và dòng sai lịch làm việc.
@@ -8406,7 +8423,7 @@ html[data-embed="true"] .ls-details,html[data-present="true"] .ls-details{displa
 </li><li>Tính tay lại 5 người ở 5 dòng khác nhau của bảng ca, kết quả khớp với bảng công.
 </li></ul>
 </article>
-<article class="ls-step" id="ct-7"><h3>Bước 8. Cộng công tháng và bù phần thiếu</h3>
+<article class="ls-step" id="ct-12"><h3>Bước 8. Cộng công tháng và bù phần thiếu</h3>
 <ol><li>Cộng công làm, công phép và công lễ, rồi so với công chuẩn.
 </li><li>Đủ công chuẩn: giữ nguyên toàn bộ OT.
 </li><li>Còn thiếu: đổi phần thiếu ra giờ, 1 công là 8 giờ. Lấy OT bù vào theo tỷ lệ 1 giờ bù 1 giờ, trừ OT ngày nghỉ trước rồi đến OT ngày thường, không dùng OT ngày lễ để bù cho số giờ còn thiếu.
@@ -8416,23 +8433,23 @@ html[data-embed="true"] .ls-details,html[data-present="true"] .ls-details{displa
 <div class="ls-table"><table><thead><tr><th>Bước tính</th><th>OT ngày nghỉ (200%)</th><th>OT ngày thường (150%)</th><th>Giờ còn thiếu</th></tr></thead><tbody><tr><td>Trước khi bù</td><td>3</td><td>12</td><td>8</td></tr><tr><td>Trừ OT ngày nghỉ</td><td>0</td><td>12</td><td>5</td></tr><tr><td>Trừ OT ngày thường</td><td>0</td><td>7</td><td>0</td></tr></tbody></table></div>
 <p>Kết quả của A: 24/24 công và 7 giờ OT 150%.</p>
 </article>
-<article class="ls-step" id="ct-8"><h3>Bước 9. Khóa bảng công</h3>
+<article class="ls-step" id="ct-13"><h3>Bước 9. Khóa bảng công</h3>
 <p>Ngày 03 hoặc 04, lưu bản chốt và chuyển sang tính lương. Lương trả vào ngày 10, nên không để trễ hạn này.</p>
 <p>Phát hiện sai sau khi khóa thì không sửa bản đã khóa. Lập một dòng điều chỉnh ghi số cũ, số mới, lý do và báo HRD.</p>
 </article>
-<article class="ls-step" id="ct-9"><h3>Một số câu hỏi Q&amp;A</h3>
-<details open><summary>1. Một ngày có tối đa 1 công không? Đến sớm trước ca có được tính giờ không? (Bước 5)</summary><p>1 ngày tối đa 1 công (trừ team upload&amp; Support và Commerce Operations); Đến trước ca trong khung giờ của Flexible mới được tính công (ví dụ flexible 8:00-9:00 thì đến trước 8:00 không tính công)</p></details>
-<details open><summary>2. Upload &amp; Support ở lại sau 18:00: cộng công hay tính OT 150%?</summary><p>Vẫn cộng vào công, sau đó đến cuối tháng phần thừa trội lên quá công định mức sẽ tính thành OT</p></details>
+<article class="ls-step" id="ct-14"><h3>Q&amp;A</h3>
+<details open><summary>1. Một ngày có tối đa 1 công không? Đến sớm trước ca có được tính giờ không? (Bước 5)</summary><p>1 ngày tối đa 1 công, áp dụng cho mọi team. Upload &amp; Support và Commerce Operations làm quá giờ chuẩn thì phần vượt ghi nhận tạm vào OT ngày thường (Ewd). Đến trước ca trong khung giờ của Flexible mới được tính công (ví dụ flexible 8:00-9:00 thì đến trước 8:00 không tính công)</p></details>
+<details open><summary>2. Upload &amp; Support ở lại sau 18:00: cộng công hay tính OT 150%?</summary><p>Ghi nhận tạm vào OT ngày thường (Ewd), không cộng vào công. Cuối tháng đối soát: bù công thiếu trước, phần còn dư trả OT 150%.</p></details>
 <details open><summary>3. Đi làm ngày nghỉ hoặc ngày lễ: ghi vào cột nào, hai nhóm không cần đơn có phải xin đơn không? (Bước 2, 6)</summary><p>Đi làm ngày nghỉ hoặc ngày lễ ghi nhận vào cột OT; hai nhóm Upload &amp; Support và Commerce Operations vẫn cần xin đơn, 2 nhóm này chỉ không cần xin đơn đối với trường hợp ở lại làm OT sau giờ làm của ngày thường.</p></details>
-<details open><summary>4. Ngày lễ trùng ngày nghỉ: tính OT 200% hay 300%? Có ai làm qua nửa đêm không? (Bước 2, 4)</summary><p>Ngày lễ trùng ngà nghỉ tính 300%; ngày nghỉ bù cho ngày lễ tính 200%; không ai làm qua đêm</p></details>
+<details open><summary>4. Ngày lễ trùng ngày nghỉ: tính OT 200% hay 300%? Có ai làm qua nửa đêm không? (Bước 2, 4)</summary><p>Ngày lễ trùng ngày nghỉ tính 300%; ngày nghỉ bù cho ngày lễ tính 200%; không ai làm qua đêm</p></details>
 <details open><summary>5. Công chuẩn có gồm ngày lễ không? Người vào hoặc nghỉ giữa tháng tính thế nào? (Bước 1)</summary><p>Công chuẩn có bao gồm ngày nghỉ lễ. người nghỉ hoặc vào giữa tháng tính công chuẩn theo lịch làm việc chung của công ty, không theo ngày làm việc thực tế của người đó.</p></details>
-<details open><summary>6. Nghỉ nửa ngày: ghi bao nhiêu công, trừ giờ nghỉ trưa ra sao? (Bước 3, 5)</summary><p>Checkin và checkout có dính vào khung giờ 12:00-13:30 thì mới trừ khung giờ này ra, nếu không trùng không giờ này thì không trừ.</p></details>
+<details open><summary>6. Nghỉ nửa ngày: ghi bao nhiêu công, trừ giờ nghỉ trưa ra sao? (Bước 3, 5)</summary><p>Checkin và checkout có dính vào khung giờ 12:00-13:30 thì mới trừ khung giờ này ra, nếu không trùng khung giờ này thì không trừ.</p></details>
 <details open><summary>7. Bù OT cho mọi trường hợp thiếu công hay chỉ khi do lỗi chủ quan? Dùng phép trước hay OT trước? (Bước 8)</summary><p>Bù OT cho mọi trường hợp thiếu công, dùng phép trước</p></details>
 <details open><summary>8. Facebook Marketing làm dưới 6 giờ: chia cho 6 hay cho 8? (Bước 5)</summary><p>Chia 8</p></details>
-<details open><summary>9. Quên chấm công: điền giờ theo đơn hay theo ca? Đơn duyệt sau khi khóa xử lý thế nào? (Bước 4, 9)</summary><p>Điền giờ theo đơn; giờ đó sau khi được ghi nhận xem như 1 log chấm công bình thường, tiếp tục đối chiếu với ca làm việc; đơn duyệt sau khi khoá không được ghi nhận trừ trường hợp đặc biệt được HRD đồng ý</p></details>
+<details open><summary>9. Quên chấm công: điền giờ theo đơn hay theo ca? Đơn duyệt sau khi khóa xử lý thế nào? (Bước 4, 9)</summary><p>Điền giờ theo đơn; giờ đó sau khi được ghi nhận xem như 1 log chấm công bình thường, tiếp tục đối chiếu với ca làm việc; đơn duyệt sau khi khóa không được ghi nhận, trừ trường hợp đặc biệt được HRD đồng ý. Khi đó lập dòng điều chỉnh như Bước 9, không sửa bản đã khóa.</p></details>
 <details open><summary>10. Nghỉ ốm, thai sản, công tác đang dùng ký hiệu gì? Ai duyệt đơn của chính HOD? (Bước 3)</summary><p>Nghỉ ốm và thai sản không được tính công nên hiển thị là 0 công, công tác được tính như giờ làm việc</p>
 <p>Quản lý trực tiếp của HOD là người duyệt đơn của HOD</p></details>
-<details open><summary>11. Remote “hạn chế” là tối đa bao nhiêu ngày, ai duyệt? (Bước 1)</summary><p>Phần note "hạn chế" này là để C&amp;B nắm nguyên tắc và cảnh báo/report khi cần, Chă có mức tối đa và người duyệt</p></details>
+<details open><summary>11. Remote “hạn chế” là tối đa bao nhiêu ngày, ai duyệt? (Bước 0)</summary><p>Phần note "hạn chế" này là để C&amp;B nắm nguyên tắc và cảnh báo/report khi cần, chưa có mức tối đa và người duyệt</p></details>
 </article>
 </section>
 
